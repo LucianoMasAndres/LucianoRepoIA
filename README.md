@@ -1,4 +1,4 @@
-# Recirculate - Sistema de Gestión
+# LucianoRepoIA — Recirculate - Sistema de Gestión
 
 Sistema completo de gestión de productos, ventas y gastos con autenticación de usuarios.
 
